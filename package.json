@@ -71,7 +71,7 @@
     "process": "PrismarineJS/node-process",
     "standard": "^17.0.0",
     "stream-browserify": "^3.0.0",
-    "three": "0.127.0",
+    "three": "0.185.1",
     "timers-browserify": "^2.0.12",
     "vec3": "^0.1.10",
     "vm-browserify": "^1.1.2",

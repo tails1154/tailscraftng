@@ -109,8 +109,8 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0
       three:
-        specifier: 0.127.0
-        version: 0.127.0
+        specifier: 0.185.1
+        version: 0.185.1
       timers-browserify:
         specifier: ^2.0.12
         version: 2.0.12
@@ -3510,11 +3510,11 @@ packages:
   three.meshline@1.4.0:
     resolution: {integrity: sha512-A8IsiMrWP8zmHisGDAJ76ZD7t/dOF/oCe/FUKNE6Bu01ZYEx8N6IlU/1Plb2aOZtAuWM2A8s8qS3hvY0OFuvOw==}
 
-  three@0.127.0:
-    resolution: {integrity: sha512-wtgrn+mhYUbobxT7QN3GPdu3SRpSBQvwY6uOzLChWS7QE//f7paDU/+wlzbg+ngeIvBBqjBHSRuywTh8A99Jng==}
-
   three@0.128.0:
     resolution: {integrity: sha512-i0ap/E+OaSfzw7bD1TtYnPo3VEplkl70WX5fZqZnfZsE3k3aSFudqrrC9ldFZfYFkn1zwDmBcdGfiIm/hnbyZA==}
+
+  three@0.185.1:
+    resolution: {integrity: sha512-5aojFCXKwnjBRZvUnt3WFfEcvUJgkN5LlijRFN95hMy8WVkG4I0QNcJE+OuWvuJ0bOdStrbfXn0pkd6/QyiAlg==}
 
   thunky@1.1.0:
     resolution: {integrity: sha512-eHY7nBftgThBqOyHGVN+l8gF0BucP09fMo0oO/Lb0w1OF80dJv+lDVpXG60WMQvkcxAkNybKsrEIE3ZtKGmPrA==}
@@ -8080,9 +8080,9 @@ snapshots:
 
   three.meshline@1.4.0: {}
 
-  three@0.127.0: {}
-
   three@0.128.0: {}
+
+  three@0.185.1: {}
 
   thunky@1.1.0: {}
 
